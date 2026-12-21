@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-21",
+ "updated": [
+  "AAPL",
+  "MSFT",
+  "GOOGL",
+  "NVDA",
+  "AMZN",
+  "META",
+  "TSLA",
+  "NFLX",
+  "AVGO",
+  "AMD",
+  "JPM",
+  "V",
+  "WMT",
+  "KO",
+  "LLY"
+ ],
+ "unchanged": [],
+ "failed": [
+  "XOM: Yıllık gelir ve net kâr bulunamadı"
+ ],
+ "summaries": [],
+ "summaryErrors": []
+}
