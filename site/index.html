@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equora</title>
+<meta name="claude:search" content="Equora by Cadem is a bilingual (Turkish and English) company research platform covering US and Turkish listed companies such as Apple, Microsoft, Nvidia, JPMorgan, Visa, Aselsan, BİM, Tüpraş and Turkish Airlines. An overview scatter chart shows revenue growth versus net margin; each company page has multi-year revenue and profit charts, margin trends, revenue segments and a research summary, plus a comparison view and a watchlist. Newspaper-style finance app look with red accents.">
+<meta name="description" content="Equora: ABD ve Türk şirketlerinin finansal verilerini, marjlarını ve büyümesini karşılaştıran şirket araştırma platformu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <a class="brand" href="#">
+   <span class="tab"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 14 L7 9 L10 12 L16 4" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="square"/></svg></span>
+   <b>Equora</b><small>by Cadem</small>
+  </a>
+  <nav>
+   <a href="#" id="nv-ov" data-i="navOv">Genel bakış</a>
+   <a href="#aapl" id="nv-co" data-i="navCo">Şirketler</a>
+   <a href="#compare" id="nv-cmp" data-i="navCmp">Karşılaştır</a>
+   <a href="#watchlist" id="nv-wl" data-i="navWl">İzleme listesi</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+   <button id="l-tr" aria-pressed="true">TR</button><button id="l-en" aria-pressed="false">EN</button>
+  </div>
+ </div>
+</header>
+
+<div class="wrap app">
+ <aside>
+  <label for="q" style="position:absolute;left:-9999px" data-i="search">Şirket ara</label>
+  <input id="q" type="search" placeholder="Şirket veya hisse kodu ara" data-ip="searchPh" autocomplete="off">
+  <div class="flt" role="group">
+   <button id="f-all" aria-pressed="true" data-i="all">Tümü</button>
+   <button id="f-US" aria-pressed="false" data-i="us">ABD</button>
+   <button id="f-TR" aria-pressed="false" data-i="trk">Türkiye</button>
+  </div>
+  <ul id="list"></ul>
+ </aside>
+
+ <main>
+  <section id="v-ov">
+   <div class="hd"><div><h1 data-i="ovT">Kim büyürken kâr da ediyor?</h1><div class="meta" id="ovSub">Veriler yükleniyor…</div></div></div>
+   <svg id="sc" class="chart" role="img" aria-label="Revenue growth vs net margin"></svg>
+   <div class="leg"><span><i style="background:var(--slate)"></i><span data-i="us">ABD</span></span><span><i style="background:var(--red)"></i><span data-i="trk">Türkiye</span></span></div>
+   <h2 data-i="rankT">Net kâr marjı sıralaması</h2>
+   <div id="rank"></div>
+   <h2 data-i="tblT">Tüm şirketler</h2>
+   <div class="scroll"><table class="stack" id="tbl"><thead><tr><th data-i="thCo">Şirket</th><th data-i="period">Dönem</th><th class="n" data-i="rev">Gelir</th><th class="n" data-i="gr">Gelir büyümesi</th><th class="n" data-i="nm">Net kâr marjı</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section id="v-co" hidden>
+   <div class="hd">
+    <div><h1 id="c-name"></h1><div class="meta" id="c-meta"></div></div>
+    <button class="star" id="star" aria-pressed="false"></button>
+   </div>
+   <div id="c-warn"></div>
+   <div class="kpis" id="kpis"></div>
+   <div class="two">
+    <div>
+     <h2 data-i="histT">Gelir ve net kâr</h2>
+     <svg id="cols" class="chart" role="img" aria-label="Revenue and net income"></svg>
+     <div class="leg"><span><i style="background:var(--soft)"></i><span data-i="rev">Gelir</span></span><span><i style="background:var(--red)"></i><span data-i="ni">Net kâr</span></span></div>
+     <h2 data-i="mgT">Net kâr marjı</h2>
+     <svg id="line" class="chart" role="img" aria-label="Net margin"></svg>
+     <div class="extra" id="extra"></div>
+    </div>
+    <div>
+     <div id="segBox"><h2 data-i="segT">Gelir dağılımı</h2><div class="seg" id="seg"></div></div>
+     <div class="sum">
+      <h2 data-i="aiSum">Araştırma özeti</h2>
+      <div id="c-sum"></div>
+      <p class="tag" data-i="aiTag" style="margin-top:12px">Özet yapay zekâ yardımıyla yazıldı, yatırım tavsiyesi değildir.</p>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section id="v-cmp" hidden>
+   <div class="hd"><h1 data-i="cmpT">Şirketleri karşılaştır</h1></div>
+   <p class="note" data-i="cmpNote">Şirketler farklı para birimlerinde raporladığı için tutarlar yerine oranlar karşılaştırılıyor.</p>
+   <div class="picks" id="picks"></div>
+   <div id="cmp"></div>
+  </section>
+
+  <section id="v-wl" hidden>
+   <div class="hd"><h1 data-i="wlT">İzleme listesi</h1></div>
+   <div id="wl"></div>
+  </section>
+ </main>
+</div>
+
+<footer class="wrap">
+ <p id="f1"></p>
+ <p data-i="f2">Equora by Cadem. Bu site yatırım tavsiyesi değildir.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

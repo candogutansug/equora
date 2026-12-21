@@ -1,0 +1,14 @@
+{
+ "name": "equora",
+ "version": "1.0.0",
+ "description": "Equora by Cadem - şirket araştırma ve analiz platformu",
+ "type": "module",
+ "private": true,
+ "scripts": {
+  "update": "node scripts/update.mjs",
+  "update:no-ai": "node scripts/update.mjs --no-ai",
+  "test": "node --test tests/equora.test.mjs",
+  "serve": "cd site && python3 -m http.server 8000"
+ },
+ "engines": { "node": ">=20" }
+}

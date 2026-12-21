@@ -1,0 +1,291 @@
+[
+ {
+  "t": "AAPL",
+  "n": "Apple",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "Tüketici teknolojisi",
+   "en": "Consumer technology"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "MSFT",
+  "n": "Microsoft",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "Yazılım ve bulut",
+   "en": "Software and cloud"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "GOOGL",
+  "n": "Alphabet",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "İnternet ve reklam",
+   "en": "Internet and advertising"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "NVDA",
+  "n": "Nvidia",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "Yarı iletken",
+   "en": "Semiconductors"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "AMZN",
+  "n": "Amazon",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "E-ticaret ve bulut",
+   "en": "E-commerce and cloud"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "META",
+  "n": "Meta",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "Sosyal medya ve reklam",
+   "en": "Social media and advertising"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "TSLA",
+  "n": "Tesla",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "Elektrikli araç ve enerji",
+   "en": "EVs and energy"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "NFLX",
+  "n": "Netflix",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "Yayın ve eğlence",
+   "en": "Streaming and entertainment"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "AVGO",
+  "n": "Broadcom",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "Yarı iletken ve altyapı yazılımı",
+   "en": "Semiconductors and infrastructure software"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "AMD",
+  "n": "AMD",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "Yarı iletken",
+   "en": "Semiconductors"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "JPM",
+  "n": "JPMorgan Chase",
+  "c": "US",
+  "cur": "USD",
+  "x": "NYSE",
+  "sec": {
+   "tr": "Bankacılık",
+   "en": "Banking"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "V",
+  "n": "Visa",
+  "c": "US",
+  "cur": "USD",
+  "x": "NYSE",
+  "sec": {
+   "tr": "Ödeme sistemleri",
+   "en": "Payments"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "WMT",
+  "n": "Walmart",
+  "c": "US",
+  "cur": "USD",
+  "x": "NASDAQ",
+  "sec": {
+   "tr": "Perakende",
+   "en": "Retail"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "KO",
+  "n": "Coca-Cola",
+  "c": "US",
+  "cur": "USD",
+  "x": "NYSE",
+  "sec": {
+   "tr": "İçecek",
+   "en": "Beverages"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "XOM",
+  "n": "ExxonMobil",
+  "c": "US",
+  "cur": "USD",
+  "x": "NYSE",
+  "sec": {
+   "tr": "Petrol ve gaz",
+   "en": "Oil and gas"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "LLY",
+  "n": "Eli Lilly",
+  "c": "US",
+  "cur": "USD",
+  "x": "NYSE",
+  "sec": {
+   "tr": "İlaç",
+   "en": "Pharmaceuticals"
+  },
+  "src": "sec"
+ },
+ {
+  "t": "ASELS",
+  "n": "Aselsan",
+  "c": "TR",
+  "cur": "TRY",
+  "x": "BIST",
+  "sec": {
+   "tr": "Savunma elektroniği",
+   "en": "Defense electronics"
+  },
+  "src": "manual"
+ },
+ {
+  "t": "BIMAS",
+  "n": "BİM",
+  "c": "TR",
+  "cur": "TRY",
+  "x": "BIST",
+  "sec": {
+   "tr": "Gıda perakendesi",
+   "en": "Food retail"
+  },
+  "src": "manual"
+ },
+ {
+  "t": "THYAO",
+  "n": "Türk Hava Yolları",
+  "en": "Turkish Airlines",
+  "c": "TR",
+  "cur": "TRY",
+  "x": "BIST",
+  "sec": {
+   "tr": "Havacılık",
+   "en": "Airlines"
+  },
+  "src": "manual"
+ },
+ {
+  "t": "TCELL",
+  "n": "Turkcell",
+  "c": "TR",
+  "cur": "TRY",
+  "x": "BIST",
+  "sec": {
+   "tr": "Telekomünikasyon",
+   "en": "Telecommunications"
+  },
+  "src": "manual"
+ },
+ {
+  "t": "FROTO",
+  "n": "Ford Otosan",
+  "c": "TR",
+  "cur": "TRY",
+  "x": "BIST",
+  "sec": {
+   "tr": "Otomotiv",
+   "en": "Automotive"
+  },
+  "src": "manual"
+ },
+ {
+  "t": "TUPRS",
+  "n": "Tüpraş",
+  "c": "TR",
+  "cur": "TRY",
+  "x": "BIST",
+  "sec": {
+   "tr": "Rafineri",
+   "en": "Oil refining"
+  },
+  "src": "manual"
+ },
+ {
+  "t": "PGSUS",
+  "n": "Pegasus",
+  "c": "TR",
+  "cur": "TRY",
+  "x": "BIST",
+  "sec": {
+   "tr": "Havacılık",
+   "en": "Airlines"
+  },
+  "src": "manual"
+ },
+ {
+  "t": "EREGL",
+  "n": "Erdemir",
+  "c": "TR",
+  "cur": "TRY",
+  "x": "BIST",
+  "sec": {
+   "tr": "Demir çelik",
+   "en": "Steel"
+  },
+  "src": "manual"
+ }
+]

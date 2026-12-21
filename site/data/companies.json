@@ -1,0 +1,1464 @@
+{
+ "updated": "2026-12-21",
+ "companies": [
+  {
+   "t": "AAPL",
+   "n": "Apple",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "Tüketici teknolojisi",
+    "en": "Consumer technology"
+   },
+   "y": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ],
+   "rev": [
+    391,
+    416.2,
+    478.8
+   ],
+   "ni": [
+    93.7,
+    112,
+    132.2
+   ],
+   "op": null,
+   "opL": "op",
+   "ocf": null,
+   "fcf": null,
+   "seg": [
+    [
+     {
+      "tr": "iPhone",
+      "en": "iPhone"
+     },
+     254.1
+    ],
+    [
+     {
+      "tr": "Servisler",
+      "en": "Services"
+     },
+     123.3
+    ],
+    [
+     {
+      "tr": "Mac",
+      "en": "Mac"
+     },
+     37.9
+    ],
+    [
+     {
+      "tr": "Giyilebilir, ev, aksesuar",
+      "en": "Wearables, home, accessories"
+     },
+     35.6
+    ],
+    [
+     {
+      "tr": "iPad",
+      "en": "iPad"
+     },
+     27.9
+    ]
+   ],
+   "segY": "FY2026",
+   "s": {
+    "tr": [
+     "FY2026 rekor bir yıl oldu: gelir yaklaşık %15, net kâr yaklaşık %18 arttı.",
+     "iPhone geliri yıllık %21 büyüyerek 254 milyar dolara çıktı; yüksek marjlı servis gelirleri de 123 milyar dolarla rekor kırdı."
+    ],
+    "en": [
+     "FY2026 was a record year: revenue up about 15%, net income up about 18%.",
+     "iPhone revenue grew 21% to $254bn, and high-margin Services hit a record $123bn."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Yeni iPhone döngüsünün kalıcılığı",
+     "Servislerin büyüme hızı",
+     "iPad ve giyilebilirlerdeki gerileme"
+    ],
+    "en": [
+     "Durability of the new iPhone cycle",
+     "Services growth rate",
+     "Softness in iPad and wearables"
+    ]
+   },
+   "sy": "FY2026",
+   "flags": []
+  },
+  {
+   "t": "MSFT",
+   "n": "Microsoft",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "Yazılım ve bulut",
+    "en": "Software and cloud"
+   },
+   "y": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ],
+   "rev": [
+    245.1,
+    281.7,
+    331.8
+   ],
+   "ni": [
+    88.1,
+    101.8,
+    133.7
+   ],
+   "op": 155.2,
+   "opL": "op",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "Azure ilk kez 100 milyar doları aştı ve %41 büyüdü; Microsoft Cloud geliri 214 milyar dolara ulaştı.",
+     "GAAP net kâr, OpenAI yatırımından gelen kazançlarla yukarı itildi; operasyonel büyümeyi görmek için faaliyet kârına (+%21) bakmak daha sağlıklı."
+    ],
+    "en": [
+     "Azure passed $100bn for the first time, growing 41%; Microsoft Cloud reached $214bn.",
+     "GAAP net income was lifted by gains on the OpenAI investment; operating income (+21%) is a cleaner read on the business."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Yapay zekâ yatırımlarının (capex) geri dönüşü",
+     "Azure büyümesinin sürmesi",
+     "Xbox tarafındaki zayıflık"
+    ],
+    "en": [
+     "Return on AI capex",
+     "Sustained Azure growth",
+     "Weakness in Xbox"
+    ]
+   },
+   "sy": "FY2026",
+   "flags": []
+  },
+  {
+   "t": "GOOGL",
+   "n": "Alphabet",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "İnternet ve reklam",
+    "en": "Internet and advertising"
+   },
+   "y": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    307.4,
+    350,
+    402.8
+   ],
+   "ni": [
+    73.8,
+    100.1,
+    132.2
+   ],
+   "op": 129,
+   "opL": "op",
+   "ocf": 164.7,
+   "fcf": 73.3,
+   "s": {
+    "tr": [
+     "Yıllık gelir ilk kez 400 milyar doları aştı; net kâr %32 arttı.",
+     "Google Cloud son çeyrekte %48 büyüdü. Rekor faaliyet nakit akışına rağmen serbest nakit akışı, yapay zekâ altyapısı yatırımları yüzünden çok daha düşük."
+    ],
+    "en": [
+     "Annual revenue topped $400bn for the first time; net income rose 32%.",
+     "Google Cloud grew 48% in Q4. Despite record operating cash flow, free cash flow is much lower because of AI infrastructure spending."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Yapay zekânın arama reklamlarına etkisi",
+     "Cloud marjı ve sipariş birikimi",
+     "Capex artışı"
+    ],
+    "en": [
+     "AI impact on search ads",
+     "Cloud margin and backlog",
+     "Rising capex"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "NVDA",
+   "n": "Nvidia",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "Yarı iletken",
+    "en": "Semiconductors"
+   },
+   "y": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ],
+   "rev": [
+    60.9,
+    130.5,
+    215.9
+   ],
+   "ni": [
+    29.8,
+    72.9,
+    120.1
+   ],
+   "op": 130.4,
+   "opL": "op",
+   "ocf": null,
+   "fcf": null,
+   "seg": [
+    [
+     {
+      "tr": "Veri merkezi",
+      "en": "Data center"
+     },
+     197.3
+    ],
+    [
+     {
+      "tr": "Diğer (oyun, profesyonel, otomotiv)",
+      "en": "Other (gaming, pro, auto)"
+     },
+     18.6
+    ]
+   ],
+   "segY": "FY2026",
+   "s": {
+    "tr": [
+     "Gelir %65 artarak 215,9 milyar dolara çıktı; bunun 197 milyar doları veri merkezi (yapay zekâ çipleri) kaynaklı.",
+     "GAAP brüt marj %75,0’dan %71,1’e geriledi; yeni ürün geçişlerinin maliyeti izlenmeli."
+    ],
+    "en": [
+     "Revenue rose 65% to $215.9bn, $197bn of it from data center (AI chips).",
+     "GAAP gross margin fell from 75.0% to 71.1%; the cost of product transitions is worth watching."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Büyük bulut şirketlerinin yatırım planları",
+     "Çin’e satış kısıtları",
+     "Brüt marjın %75 civarına dönmesi"
+    ],
+    "en": [
+     "Cloud giants’ capex plans",
+     "China sales restrictions",
+     "Gross margin back toward 75%"
+    ]
+   },
+   "sy": "FY2026",
+   "flags": []
+  },
+  {
+   "t": "AMZN",
+   "n": "Amazon",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "E-ticaret ve bulut",
+    "en": "E-commerce and cloud"
+   },
+   "y": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    574.8,
+    638,
+    716.9
+   ],
+   "ni": [
+    30.4,
+    59.2,
+    77.7
+   ],
+   "op": 80,
+   "opL": "op",
+   "ocf": null,
+   "fcf": 11.2,
+   "seg": [
+    [
+     {
+      "tr": "Kuzey Amerika",
+      "en": "North America"
+     },
+     426.3
+    ],
+    [
+     {
+      "tr": "Uluslararası",
+      "en": "International"
+     },
+     161.9
+    ],
+    [
+     {
+      "tr": "AWS",
+      "en": "AWS"
+     },
+     128.7
+    ]
+   ],
+   "segY": "2025",
+   "s": {
+    "tr": [
+     "AWS gelirin yalnızca %18’i ama 80 milyar dolarlık faaliyet kârının 45,6 milyar dolarını tek başına üretiyor.",
+     "Serbest nakit akışı yatırım harcamaları yüzünden 11,2 milyar dolara düştü; şirket 2026’da yaklaşık 200 milyar dolar capex planlıyor."
+    ],
+    "en": [
+     "AWS is only 18% of revenue but earns $45.6bn of the $80bn operating income.",
+     "Free cash flow fell to $11.2bn on heavy capex; Amazon plans about $200bn of capex in 2026."
+    ]
+   },
+   "w": {
+    "tr": [
+     "AWS büyüme hızı",
+     "Capex’in serbest nakit akışına etkisi",
+     "Perakende marjları"
+    ],
+    "en": [
+     "AWS growth rate",
+     "Capex impact on free cash flow",
+     "Retail margins"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "META",
+   "n": "Meta",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "Sosyal medya ve reklam",
+    "en": "Social media and advertising"
+   },
+   "y": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    134.9,
+    164.5,
+    201
+   ],
+   "ni": [
+    39.1,
+    62.4,
+    60.5
+   ],
+   "op": 83.3,
+   "opL": "op",
+   "ocf": 115.8,
+   "fcf": 43.6,
+   "s": {
+    "tr": [
+     "Gelir %22 artarak 201 milyar dolara çıktı; günlük aktif kullanıcı sayısı 3,58 milyar.",
+     "Net kârdaki %3’lük düşüş, ABD vergi yasası değişikliğinden kaynaklanan tek seferlik bir vergi giderinden kaynaklanıyor; faaliyet kârı %20 arttı."
+    ],
+    "en": [
+     "Revenue rose 22% to $201bn; daily active people reached 3.58bn.",
+     "The 3% dip in net income comes from a one-time tax charge tied to US tax law changes; operating income rose 20%."
+    ]
+   },
+   "w": {
+    "tr": [
+     "2026 capex (115-135 milyar dolar)",
+     "AB ve ABD’deki düzenleyici riskler",
+     "Yapay zekâ yatırımlarının reklama katkısı"
+    ],
+    "en": [
+     "2026 capex ($115-135bn)",
+     "EU and US regulatory risk",
+     "AI payoff in ads"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "TSLA",
+   "n": "Tesla",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "Elektrikli araç ve enerji",
+    "en": "EVs and energy"
+   },
+   "y": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    96.8,
+    97.7,
+    94.8
+   ],
+   "ni": [
+    15,
+    7.1,
+    3.8
+   ],
+   "op": null,
+   "opL": "op",
+   "ocf": null,
+   "fcf": null,
+   "seg": [
+    [
+     {
+      "tr": "Otomotiv",
+      "en": "Automotive"
+     },
+     69.5
+    ],
+    [
+     {
+      "tr": "Enerji üretimi ve depolama",
+      "en": "Energy generation and storage"
+     },
+     12.8
+    ],
+    [
+     {
+      "tr": "Servis ve diğer",
+      "en": "Services and other"
+     },
+     12.5
+    ]
+   ],
+   "segY": "2025",
+   "s": {
+    "tr": [
+     "Tesla tarihinde ilk kez yıllık gelir düşüşü yaşadı (%3); otomotiv geliri %10 geriledi.",
+     "Net kâr %46 düşerek 3,8 milyar dolara indi. Enerji depolama ise %27 büyüyerek parlak nokta oldu."
+    ],
+    "en": [
+     "Tesla posted its first-ever annual revenue decline (-3%); automotive revenue fell 10%.",
+     "Net income fell 46% to $3.8bn. Energy storage grew 27% and was the bright spot."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Teslimat sayıları",
+     "Robotaksi ve Cybercab takvimi",
+     "Enerji segmentinin büyümesi"
+    ],
+    "en": [
+     "Delivery numbers",
+     "Robotaxi and Cybercab timeline",
+     "Energy segment growth"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "NFLX",
+   "n": "Netflix",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "Yayın ve eğlence",
+    "en": "Streaming and entertainment"
+   },
+   "y": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    33.7,
+    39,
+    45.2
+   ],
+   "ni": [
+    5.4,
+    8.7,
+    11
+   ],
+   "op": 13.3,
+   "opL": "op",
+   "ocf": null,
+   "fcf": 9.5,
+   "s": {
+    "tr": [
+     "Gelir %16 artarak 45,2 milyar dolara çıktı; faaliyet marjı %26,7’den %29,5’e yükseldi.",
+     "Reklam geliri 2,5 katından fazla büyüyerek 1,5 milyar doları aştı. Warner Bros. satın alması büyük bir değişken."
+    ],
+    "en": [
+     "Revenue rose 16% to $45.2bn; operating margin improved from 26.7% to 29.5%.",
+     "Ad revenue grew more than 2.5x to over $1.5bn. The Warner Bros. acquisition is a big swing factor."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Warner Bros. satın almasının finansmanı",
+     "Reklam gelirinin büyümesi",
+     "Fiyat artışlarına kullanıcı tepkisi"
+    ],
+    "en": [
+     "Financing the Warner Bros. deal",
+     "Ad revenue growth",
+     "User response to price increases"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "AVGO",
+   "n": "Broadcom",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "Yarı iletken ve altyapı yazılımı",
+    "en": "Semiconductors and infrastructure software"
+   },
+   "y": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ],
+   "rev": [
+    51.6,
+    63.9,
+    106.5
+   ],
+   "ni": [
+    5.9,
+    23.1,
+    45.5
+   ],
+   "op": 54.7,
+   "opL": "op",
+   "ocf": 47.2,
+   "fcf": 45.3,
+   "seg": [
+    [
+     {
+      "tr": "Ürünler (çipler)",
+      "en": "Products (chips)"
+     },
+     85.5
+    ],
+    [
+     {
+      "tr": "Abonelik ve hizmetler (yazılım)",
+      "en": "Subscriptions and services (software)"
+     },
+     21
+    ]
+   ],
+   "segY": "FY2026",
+   "s": {
+    "tr": [
+     "FY2026’da gelir %67 artarak 106,5 milyar dolara, net kâr neredeyse iki katına çıktı.",
+     "Büyümeyi büyük bulut şirketleri için tasarlanan özel yapay zekâ çipleri taşıyor; son çeyrekte yapay zekâ yarı iletken geliri %245 arttı."
+    ],
+    "en": [
+     "FY2026 revenue rose 67% to $106.5bn and net income nearly doubled.",
+     "Custom AI chips for big cloud companies drive growth; AI semiconductor revenue rose 245% in Q4."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Az sayıda büyük müşteriye bağımlılık",
+     "VMware yazılım gelirlerinin büyümesi",
+     "Marjların korunması"
+    ],
+    "en": [
+     "Reliance on a few large customers",
+     "VMware software growth",
+     "Holding margins"
+    ]
+   },
+   "sy": "FY2026",
+   "flags": []
+  },
+  {
+   "t": "AMD",
+   "n": "AMD",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "Yarı iletken",
+    "en": "Semiconductors"
+   },
+   "y": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    22.7,
+    25.8,
+    34.6
+   ],
+   "ni": [
+    0.9,
+    1.6,
+    4.3
+   ],
+   "op": 3.7,
+   "opL": "op",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "2025’te gelir %34 artarak rekor 34,6 milyar dolara çıktı; net kâr 4,3 milyar dolar oldu.",
+     "Kârlılık Nvidia ve Broadcom’un çok gerisinde; ihracat kısıtları yüzünden yaklaşık 440 milyon dolarlık stok gideri de yazıldı."
+    ],
+    "en": [
+     "2025 revenue rose 34% to a record $34.6bn; net income was $4.3bn.",
+     "Profitability trails Nvidia and Broadcom by far; export controls also caused about $440m of inventory charges."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Instinct yapay zekâ GPU’larının yayılması",
+     "Veri merkezi pazar payı",
+     "İhracat kuralları"
+    ],
+    "en": [
+     "Ramp of Instinct AI GPUs",
+     "Data center market share",
+     "Export rules"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "JPM",
+   "n": "JPMorgan Chase",
+   "c": "US",
+   "cur": "USD",
+   "x": "NYSE",
+   "src": "sec",
+   "sec": {
+    "tr": "Bankacılık",
+    "en": "Banking"
+   },
+   "y": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    158.1,
+    177.6,
+    182.4
+   ],
+   "ni": [
+    49.6,
+    58.5,
+    57
+   ],
+   "op": null,
+   "opL": "op",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "ABD’nin en büyük bankası 2025’te 182,4 milyar dolar net gelir ve 57 milyar dolar net kâr açıkladı.",
+     "Net kârdaki hafif düşüş, 2024’teki tek seferlik Visa hissesi kazancı ve artan kredi karşılıklarından kaynaklanıyor."
+    ],
+    "en": [
+     "The largest US bank reported $182.4bn of net revenue and $57bn of net income in 2025.",
+     "The small profit dip reflects a one-off Visa share gain in 2024 and higher credit provisions."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Net faiz gelirinin 2026 görünümü",
+     "Kredi kalitesi ve Apple Card portföyü",
+     "Yatırım bankacılığı ücretleri"
+    ],
+    "en": [
+     "2026 net interest income outlook",
+     "Credit quality and the Apple Card portfolio",
+     "Investment banking fees"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "V",
+   "n": "Visa",
+   "c": "US",
+   "cur": "USD",
+   "x": "NYSE",
+   "src": "sec",
+   "sec": {
+    "tr": "Ödeme sistemleri",
+    "en": "Payments"
+   },
+   "y": [
+    "FY2024",
+    "FY2025",
+    "FY2026"
+   ],
+   "rev": [
+    35.9,
+    40,
+    45.9
+   ],
+   "ni": [
+    19.7,
+    20.1,
+    23.5
+   ],
+   "op": null,
+   "opL": "op",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "FY2026’da net gelir %15 artarak 45,9 milyar dolara çıktı; şirkete göre pandemi sonrası toparlanma hariç 15 yılı aşkın sürenin en hızlı büyümesi.",
+     "Gelirin yarısından fazlası net kâra dönüşüyor; bu, ağ iş modelinin ne kadar kârlı olduğunu gösteriyor."
+    ],
+    "en": [
+     "FY2026 net revenue grew 15% to $45.9bn, its fastest growth in over 15 years excluding the post-pandemic rebound.",
+     "More than half of revenue turns into net income, showing how profitable a network business can be."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Bankalara verilen teşviklerin artışı",
+     "Yurt dışı harcama hacmi",
+     "Düzenleyici riskler"
+    ],
+    "en": [
+     "Rising client incentives",
+     "Cross-border volume",
+     "Regulatory risk"
+    ]
+   },
+   "sy": "FY2026",
+   "flags": []
+  },
+  {
+   "t": "WMT",
+   "n": "Walmart",
+   "c": "US",
+   "cur": "USD",
+   "x": "NASDAQ",
+   "src": "sec",
+   "sec": {
+    "tr": "Perakende",
+    "en": "Retail"
+   },
+   "y": [
+    "FY2025",
+    "FY2026"
+   ],
+   "rev": [
+    681,
+    713.2
+   ],
+   "ni": [
+    20.2,
+    22.3
+   ],
+   "op": 29.8,
+   "opL": "op",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "FY2026’da toplam gelir %4,7 artarak 713,2 milyar dolara ulaştı; e-ticaret satışları ilk kez 150 milyar doları geçti.",
+     "Perakendede marjlar ince: faaliyet marjı yaklaşık %4. Reklam ve üyelik gelirleri kârlılığı destekleyen yeni alanlar."
+    ],
+    "en": [
+     "FY2026 total revenue rose 4.7% to $713.2bn; e-commerce sales topped $150bn for the first time.",
+     "Retail margins are thin, with an operating margin of about 4%. Advertising and membership income are new profit drivers."
+    ]
+   },
+   "w": {
+    "tr": [
+     "E-ticaretin kârlılığı",
+     "Reklam gelirinin büyümesi",
+     "FY2027 satış beklentisi"
+    ],
+    "en": [
+     "E-commerce profitability",
+     "Advertising growth",
+     "FY2027 sales outlook"
+    ]
+   },
+   "sy": "FY2026",
+   "flags": []
+  },
+  {
+   "t": "KO",
+   "n": "Coca-Cola",
+   "c": "US",
+   "cur": "USD",
+   "x": "NYSE",
+   "src": "sec",
+   "sec": {
+    "tr": "İçecek",
+    "en": "Beverages"
+   },
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    47.1,
+    47.9
+   ],
+   "ni": [
+    10.6,
+    13.1
+   ],
+   "op": 13.7,
+   "opL": "op",
+   "ocf": 7.4,
+   "fcf": 5.3,
+   "s": {
+    "tr": [
+     "2025’te net gelir %2, kur etkisi ve satın almalar hariç organik gelir %5 arttı.",
+     "Faaliyet marjı %21,2’den %28,7’ye yükseldi; nakit akışı ise fairlife satın almasına bağlı tek seferlik ödemeyle düşük kaldı."
+    ],
+    "en": [
+     "Net revenue grew 2% in 2025, and organic revenue grew 5%.",
+     "Operating margin rose from 21.2% to 28.7%; cash flow was held down by a one-time fairlife payment."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Satış hacminin yatay seyri",
+     "Kur etkisi",
+     "Fiyat artışlarının sürdürülebilirliği"
+    ],
+    "en": [
+     "Flat unit volume",
+     "Currency headwinds",
+     "Sustainability of price increases"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "XOM",
+   "n": "ExxonMobil",
+   "c": "US",
+   "cur": "USD",
+   "x": "NYSE",
+   "src": "sec",
+   "sec": {
+    "tr": "Petrol ve gaz",
+    "en": "Oil and gas"
+   },
+   "y": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    334.7,
+    339.2,
+    323.9
+   ],
+   "ni": [
+    36,
+    33.7,
+    28.8
+   ],
+   "op": null,
+   "opL": "op",
+   "ocf": 52,
+   "fcf": 26.1,
+   "s": {
+    "tr": [
+     "Zayıf petrol fiyatları ve kimya marjları yüzünden 2025 kârı 28,8 milyar dolara geriledi.",
+     "Buna rağmen üretim 40 yılın en yüksek seviyesine çıktı ve hissedarlara 37,2 milyar dolar dağıtıldı."
+    ],
+    "en": [
+     "Weaker oil prices and chemical margins cut 2025 earnings to $28.8bn.",
+     "Even so, production hit a 40-year high and $37.2bn went back to shareholders."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Petrol fiyatları",
+     "Yatırım harcamaları",
+     "Yeni LNG projeleri"
+    ],
+    "en": [
+     "Oil prices",
+     "Capital spending",
+     "New LNG projects"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "LLY",
+   "n": "Eli Lilly",
+   "c": "US",
+   "cur": "USD",
+   "x": "NYSE",
+   "src": "sec",
+   "sec": {
+    "tr": "İlaç",
+    "en": "Pharmaceuticals"
+   },
+   "y": [
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    34.1,
+    45,
+    65.2
+   ],
+   "ni": [
+    5.2,
+    10.6,
+    20.6
+   ],
+   "op": 26.3,
+   "opL": "op",
+   "ocf": null,
+   "fcf": null,
+   "seg": [
+    [
+     {
+      "tr": "Mounjaro",
+      "en": "Mounjaro"
+     },
+     23
+    ],
+    [
+     {
+      "tr": "Zepbound",
+      "en": "Zepbound"
+     },
+     13.5
+    ],
+    [
+     {
+      "tr": "Verzenio",
+      "en": "Verzenio"
+     },
+     5.7
+    ],
+    [
+     {
+      "tr": "Diğer ürünler",
+      "en": "Other products"
+     },
+     23
+    ]
+   ],
+   "segY": "2025",
+   "s": {
+    "tr": [
+     "2025’te gelir %45 artarak 65,2 milyar dolara çıktı; büyümeyi Mounjaro ve Zepbound taşıdı.",
+     "Şirket 2026 için 80-83 milyar dolar gelir bekliyor; ancak ABD’de ortalama fiyatlar düşüyor."
+    ],
+    "en": [
+     "2025 revenue rose 45% to $65.2bn, driven by Mounjaro and Zepbound.",
+     "Lilly guides to $80-83bn of revenue in 2026, though average US prices are falling."
+    ]
+   },
+   "w": {
+    "tr": [
+     "ABD’deki fiyat baskısı",
+     "Yeni ilaç onayları",
+     "Üretim kapasitesi"
+    ],
+    "en": [
+     "US pricing pressure",
+     "New drug approvals",
+     "Manufacturing capacity"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "ASELS",
+   "n": "Aselsan",
+   "c": "TR",
+   "cur": "TRY",
+   "x": "BIST",
+   "src": "manual",
+   "sec": {
+    "tr": "Savunma elektroniği",
+    "en": "Defense electronics"
+   },
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    157.3,
+    180.4
+   ],
+   "ni": [
+    20,
+    29.9
+   ],
+   "op": 47.3,
+   "opL": "ebitda",
+   "ocf": 49,
+   "fcf": 10,
+   "s": {
+    "tr": [
+     "Hasılat reel olarak %15 artarak 180,4 milyar TL’ye, net kâr %50 artarak 29,9 milyar TL’ye çıktı.",
+     "Bakiye siparişler %46 artışla 20,4 milyar dolara ulaştı; bu, önümüzdeki yılların gelirine güçlü bir görünürlük sağlıyor."
+    ],
+    "en": [
+     "Revenue grew 15% in real terms to TRY 180.4bn; net income rose 50% to TRY 29.9bn.",
+     "Backlog jumped 46% to $20.4bn, giving strong visibility into future revenue."
+    ]
+   },
+   "w": {
+    "tr": [
+     "İhracat teslimatları",
+     "Siparişlerin gelire dönüşme hızı",
+     "Serbest nakit akışı"
+    ],
+    "en": [
+     "Export deliveries",
+     "Backlog conversion",
+     "Free cash flow"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "BIMAS",
+   "n": "BİM",
+   "c": "TR",
+   "cur": "TRY",
+   "x": "BIST",
+   "src": "manual",
+   "sec": {
+    "tr": "Gıda perakendesi",
+    "en": "Food retail"
+   },
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    680.1,
+    721.1
+   ],
+   "ni": [
+    24.3,
+    18.6
+   ],
+   "op": 43.5,
+   "opL": "ebitda",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "Yüksek indirimli market zinciri 2025 sonunda 14.473 mağazaya ulaştı; hasılat %6 arttı.",
+     "FAVÖK marjı yaklaşık %6’ya yükselse de net kâr %23 geriledi. Perakendede marjlar ince olduğu için küçük değişimler kârı çok etkiliyor."
+    ],
+    "en": [
+     "The hard-discount chain reached 14,473 stores at end-2025; revenue rose 6%.",
+     "EBITDA margin improved to about 6%, yet net income fell 23%. Thin retail margins make profit very sensitive."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Gıda enflasyonu ve talep",
+     "Mağaza açılış hızı",
+     "FAVÖK marjının korunması"
+    ],
+    "en": [
+     "Food inflation and demand",
+     "Store opening pace",
+     "Holding the EBITDA margin"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "THYAO",
+   "n": "Türk Hava Yolları",
+   "en": "Turkish Airlines",
+   "c": "TR",
+   "cur": "TRY",
+   "x": "BIST",
+   "src": "manual",
+   "sec": {
+    "tr": "Havacılık",
+    "en": "Airlines"
+   },
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    745.4,
+    955.5
+   ],
+   "ni": [
+    113.4,
+    118.2
+   ],
+   "op": 158.2,
+   "opL": "ebitda",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "Dolar bazında toplam gelir %6,3 artarak 24,1 milyar dolara, esas faaliyet kârı 2,2 milyar dolara ulaştı.",
+     "TL bazında net kâr %4 arttı ama net borç da yükseldi; uçak ve motor teslimat sorunları büyümeyi sınırlıyor."
+    ],
+    "en": [
+     "In dollar terms revenue grew 6.3% to $24.1bn, with operating profit of $2.2bn.",
+     "Net income rose 4% in TRY, but net debt also climbed; aircraft and engine delivery issues limit growth."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Yakıt fiyatları",
+     "Motor ve uçak teslimatları",
+     "Net borç seviyesi"
+    ],
+    "en": [
+     "Fuel prices",
+     "Engine and aircraft deliveries",
+     "Net debt level"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "TCELL",
+   "n": "Turkcell",
+   "c": "TR",
+   "cur": "TRY",
+   "x": "BIST",
+   "src": "manual",
+   "sec": {
+    "tr": "Telekomünikasyon",
+    "en": "Telecommunications"
+   },
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    218.2,
+    241.5
+   ],
+   "ni": [
+    14.5,
+    17.8
+   ],
+   "op": 104.1,
+   "opL": "ebitda",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "Konsolide gelir %10,7 artarak 241,5 milyar TL’ye çıktı; FAVÖK marjı %43,1 ile çok yüksek.",
+     "Sürdürülen faaliyetlerden net kâr %22,6 arttı. 2024’teki tek seferlik satış kazancı dahil toplam net kâr ise düştü; iki rakam karıştırılmamalı."
+    ],
+    "en": [
+     "Consolidated revenue rose 10.7% to TRY 241.5bn; EBITDA margin is very high at 43.1%.",
+     "Net income from continuing operations rose 22.6%. Total net income incl. a one-off 2024 sale gain fell, so don’t mix the two."
+    ]
+   },
+   "w": {
+    "tr": [
+     "5G yatırımları (2026’da gelirin ~%25’i capex)",
+     "Google Cloud ile veri merkezi projesi",
+     "Faturalı abone büyümesi"
+    ],
+    "en": [
+     "5G investment (~25% of revenue as capex in 2026)",
+     "Data center project with Google Cloud",
+     "Postpaid subscriber growth"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "FROTO",
+   "n": "Ford Otosan",
+   "c": "TR",
+   "cur": "TRY",
+   "x": "BIST",
+   "src": "manual",
+   "sec": {
+    "tr": "Otomotiv",
+    "en": "Automotive"
+   },
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    778.8,
+    830.8
+   ],
+   "ni": [
+    50.9,
+    34
+   ],
+   "op": 66.6,
+   "opL": "ebitda",
+   "ocf": null,
+   "fcf": null,
+   "seg": [
+    [
+     {
+      "tr": "Yurt dışı satışlar",
+      "en": "Exports"
+     },
+     660.2
+    ],
+    [
+     {
+      "tr": "Yurt içi satışlar",
+      "en": "Domestic sales"
+     },
+     170.6
+    ]
+   ],
+   "segY": "2025",
+   "s": {
+    "tr": [
+     "Gelirin %79’u ihracattan geliyor; hasılat %6,7 artarak 830,8 milyar TL oldu.",
+     "Düzeltilmiş FAVÖK %19 artsa da ertelenmiş vergi ve finansman giderleri nedeniyle net kâr %33 düştü."
+    ],
+    "en": [
+     "79% of revenue comes from exports; revenue rose 6.7% to TRY 830.8bn.",
+     "Adjusted EBITDA rose 19%, but deferred tax and financing costs cut net income 33%."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Avrupa’daki ticari araç talebi",
+     "Euro/TL kuru",
+     "Finansman maliyetleri"
+    ],
+    "en": [
+     "European commercial vehicle demand",
+     "EUR/TRY rate",
+     "Financing costs"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "TUPRS",
+   "n": "Tüpraş",
+   "c": "TR",
+   "cur": "TRY",
+   "x": "BIST",
+   "src": "manual",
+   "sec": {
+    "tr": "Rafineri",
+    "en": "Oil refining"
+   },
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    1060.7,
+    830.4
+   ],
+   "ni": [
+    24,
+    29.5
+   ],
+   "op": 62.1,
+   "opL": "ebitda",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "Ürün fiyatlarının düşmesiyle hasılat %22 geriledi ama net kâr %23 artarak 29,5 milyar TL’ye çıktı.",
+     "Net rafineri marjı varil başına 7 dolar ile şirketin beklentisinin üzerinde gerçekleşti; kârdaki artışa vergi kalemi de destek verdi."
+    ],
+    "en": [
+     "Revenue fell 22% as product prices dropped, but net income rose 23% to TRY 29.5bn.",
+     "Net refining margin of $7 per barrel beat guidance; a tax item also helped profit."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Rafineri marjları",
+     "Ham petrol fiyatları",
+     "Temettü politikası"
+    ],
+    "en": [
+     "Refining margins",
+     "Crude oil prices",
+     "Dividend policy"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "PGSUS",
+   "n": "Pegasus",
+   "c": "TR",
+   "cur": "TRY",
+   "x": "BIST",
+   "src": "manual",
+   "sec": {
+    "tr": "Havacılık",
+    "en": "Airlines"
+   },
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    111.8,
+    154.1
+   ],
+   "ni": [
+    13.3,
+    13.8
+   ],
+   "op": 37.1,
+   "opL": "ebitda",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "Hasılat %38 artarak 154,1 milyar TL’ye çıktı; net kâr %3 artışla 13,8 milyar TL oldu.",
+     "Esas faaliyet kârı %44 daraldı ve FAVÖK marjı yaklaşık 4 puan düştü; filo yatırımları nedeniyle net borç artıyor."
+    ],
+    "en": [
+     "Revenue rose 38% to TRY 154.1bn; net income edged up 3% to TRY 13.8bn.",
+     "Operating profit fell 44% and EBITDA margin dropped about 4 points; net debt is rising with fleet investment."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Maliyet baskısı",
+     "Borç seviyesi",
+     "Yakıt fiyatları"
+    ],
+    "en": [
+     "Cost pressure",
+     "Debt level",
+     "Fuel prices"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  },
+  {
+   "t": "EREGL",
+   "n": "Erdemir",
+   "c": "TR",
+   "cur": "TRY",
+   "x": "BIST",
+   "src": "manual",
+   "sec": {
+    "tr": "Demir çelik",
+    "en": "Steel"
+   },
+   "y": [
+    "2024",
+    "2025"
+   ],
+   "rev": [
+    204.1,
+    208.9
+   ],
+   "ni": [
+    13.5,
+    0.5
+   ],
+   "op": 20.5,
+   "opL": "ebitda",
+   "ocf": null,
+   "fcf": null,
+   "s": {
+    "tr": [
+     "Hasılat %2 artışla 208,9 milyar TL’de yatay kalırken net kâr %96 düşüşle yaklaşık 0,5 milyar TL’ye indi.",
+     "Son çeyrekte net zarar oluştu; ihracat pazarlarındaki koruma önlemleri rekabeti artırıyor."
+    ],
+    "en": [
+     "Revenue was flat at TRY 208.9bn (+2%), while net income fell 96% to about TRY 0.5bn.",
+     "Q4 was loss-making; protective measures in export markets are increasing competition."
+    ]
+   },
+   "w": {
+    "tr": [
+     "Çelik fiyatları",
+     "Avrupa’nın karbon düzenlemesi (SKDM)",
+     "Maliyetler ve net borç"
+    ],
+    "en": [
+     "Steel prices",
+     "EU carbon border rules (CBAM)",
+     "Costs and net debt"
+    ]
+   },
+   "sy": "2025",
+   "flags": []
+  }
+ ]
+}

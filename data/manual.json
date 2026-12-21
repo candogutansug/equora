@@ -1,0 +1,347 @@
+{
+ "ASELS": {
+  "y": [
+   "2024",
+   "2025"
+  ],
+  "rev": [
+   157.3,
+   180.4
+  ],
+  "ni": [
+   20,
+   29.9
+  ],
+  "op": 47.3,
+  "opL": "ebitda",
+  "ocf": 49,
+  "fcf": 10,
+  "s": {
+   "tr": [
+    "Hasılat reel olarak %15 artarak 180,4 milyar TL’ye, net kâr %50 artarak 29,9 milyar TL’ye çıktı.",
+    "Bakiye siparişler %46 artışla 20,4 milyar dolara ulaştı; bu, önümüzdeki yılların gelirine güçlü bir görünürlük sağlıyor."
+   ],
+   "en": [
+    "Revenue grew 15% in real terms to TRY 180.4bn; net income rose 50% to TRY 29.9bn.",
+    "Backlog jumped 46% to $20.4bn, giving strong visibility into future revenue."
+   ]
+  },
+  "w": {
+   "tr": [
+    "İhracat teslimatları",
+    "Siparişlerin gelire dönüşme hızı",
+    "Serbest nakit akışı"
+   ],
+   "en": [
+    "Export deliveries",
+    "Backlog conversion",
+    "Free cash flow"
+   ]
+  },
+  "sy": "2025"
+ },
+ "BIMAS": {
+  "y": [
+   "2024",
+   "2025"
+  ],
+  "rev": [
+   680.1,
+   721.1
+  ],
+  "ni": [
+   24.3,
+   18.6
+  ],
+  "op": 43.5,
+  "opL": "ebitda",
+  "ocf": null,
+  "fcf": null,
+  "s": {
+   "tr": [
+    "Yüksek indirimli market zinciri 2025 sonunda 14.473 mağazaya ulaştı; hasılat %6 arttı.",
+    "FAVÖK marjı yaklaşık %6’ya yükselse de net kâr %23 geriledi. Perakendede marjlar ince olduğu için küçük değişimler kârı çok etkiliyor."
+   ],
+   "en": [
+    "The hard-discount chain reached 14,473 stores at end-2025; revenue rose 6%.",
+    "EBITDA margin improved to about 6%, yet net income fell 23%. Thin retail margins make profit very sensitive."
+   ]
+  },
+  "w": {
+   "tr": [
+    "Gıda enflasyonu ve talep",
+    "Mağaza açılış hızı",
+    "FAVÖK marjının korunması"
+   ],
+   "en": [
+    "Food inflation and demand",
+    "Store opening pace",
+    "Holding the EBITDA margin"
+   ]
+  },
+  "sy": "2025"
+ },
+ "THYAO": {
+  "y": [
+   "2024",
+   "2025"
+  ],
+  "rev": [
+   745.4,
+   955.5
+  ],
+  "ni": [
+   113.4,
+   118.2
+  ],
+  "op": 158.2,
+  "opL": "ebitda",
+  "ocf": null,
+  "fcf": null,
+  "s": {
+   "tr": [
+    "Dolar bazında toplam gelir %6,3 artarak 24,1 milyar dolara, esas faaliyet kârı 2,2 milyar dolara ulaştı.",
+    "TL bazında net kâr %4 arttı ama net borç da yükseldi; uçak ve motor teslimat sorunları büyümeyi sınırlıyor."
+   ],
+   "en": [
+    "In dollar terms revenue grew 6.3% to $24.1bn, with operating profit of $2.2bn.",
+    "Net income rose 4% in TRY, but net debt also climbed; aircraft and engine delivery issues limit growth."
+   ]
+  },
+  "w": {
+   "tr": [
+    "Yakıt fiyatları",
+    "Motor ve uçak teslimatları",
+    "Net borç seviyesi"
+   ],
+   "en": [
+    "Fuel prices",
+    "Engine and aircraft deliveries",
+    "Net debt level"
+   ]
+  },
+  "sy": "2025"
+ },
+ "TCELL": {
+  "y": [
+   "2024",
+   "2025"
+  ],
+  "rev": [
+   218.2,
+   241.5
+  ],
+  "ni": [
+   14.5,
+   17.8
+  ],
+  "op": 104.1,
+  "opL": "ebitda",
+  "ocf": null,
+  "fcf": null,
+  "s": {
+   "tr": [
+    "Konsolide gelir %10,7 artarak 241,5 milyar TL’ye çıktı; FAVÖK marjı %43,1 ile çok yüksek.",
+    "Sürdürülen faaliyetlerden net kâr %22,6 arttı. 2024’teki tek seferlik satış kazancı dahil toplam net kâr ise düştü; iki rakam karıştırılmamalı."
+   ],
+   "en": [
+    "Consolidated revenue rose 10.7% to TRY 241.5bn; EBITDA margin is very high at 43.1%.",
+    "Net income from continuing operations rose 22.6%. Total net income incl. a one-off 2024 sale gain fell, so don’t mix the two."
+   ]
+  },
+  "w": {
+   "tr": [
+    "5G yatırımları (2026’da gelirin ~%25’i capex)",
+    "Google Cloud ile veri merkezi projesi",
+    "Faturalı abone büyümesi"
+   ],
+   "en": [
+    "5G investment (~25% of revenue as capex in 2026)",
+    "Data center project with Google Cloud",
+    "Postpaid subscriber growth"
+   ]
+  },
+  "sy": "2025"
+ },
+ "FROTO": {
+  "y": [
+   "2024",
+   "2025"
+  ],
+  "rev": [
+   778.8,
+   830.8
+  ],
+  "ni": [
+   50.9,
+   34
+  ],
+  "op": 66.6,
+  "opL": "ebitda",
+  "ocf": null,
+  "fcf": null,
+  "seg": [
+   [
+    {
+     "tr": "Yurt dışı satışlar",
+     "en": "Exports"
+    },
+    660.2
+   ],
+   [
+    {
+     "tr": "Yurt içi satışlar",
+     "en": "Domestic sales"
+    },
+    170.6
+   ]
+  ],
+  "segY": "2025",
+  "s": {
+   "tr": [
+    "Gelirin %79’u ihracattan geliyor; hasılat %6,7 artarak 830,8 milyar TL oldu.",
+    "Düzeltilmiş FAVÖK %19 artsa da ertelenmiş vergi ve finansman giderleri nedeniyle net kâr %33 düştü."
+   ],
+   "en": [
+    "79% of revenue comes from exports; revenue rose 6.7% to TRY 830.8bn.",
+    "Adjusted EBITDA rose 19%, but deferred tax and financing costs cut net income 33%."
+   ]
+  },
+  "w": {
+   "tr": [
+    "Avrupa’daki ticari araç talebi",
+    "Euro/TL kuru",
+    "Finansman maliyetleri"
+   ],
+   "en": [
+    "European commercial vehicle demand",
+    "EUR/TRY rate",
+    "Financing costs"
+   ]
+  },
+  "sy": "2025"
+ },
+ "TUPRS": {
+  "y": [
+   "2024",
+   "2025"
+  ],
+  "rev": [
+   1060.7,
+   830.4
+  ],
+  "ni": [
+   24,
+   29.5
+  ],
+  "op": 62.1,
+  "opL": "ebitda",
+  "ocf": null,
+  "fcf": null,
+  "s": {
+   "tr": [
+    "Ürün fiyatlarının düşmesiyle hasılat %22 geriledi ama net kâr %23 artarak 29,5 milyar TL’ye çıktı.",
+    "Net rafineri marjı varil başına 7 dolar ile şirketin beklentisinin üzerinde gerçekleşti; kârdaki artışa vergi kalemi de destek verdi."
+   ],
+   "en": [
+    "Revenue fell 22% as product prices dropped, but net income rose 23% to TRY 29.5bn.",
+    "Net refining margin of $7 per barrel beat guidance; a tax item also helped profit."
+   ]
+  },
+  "w": {
+   "tr": [
+    "Rafineri marjları",
+    "Ham petrol fiyatları",
+    "Temettü politikası"
+   ],
+   "en": [
+    "Refining margins",
+    "Crude oil prices",
+    "Dividend policy"
+   ]
+  },
+  "sy": "2025"
+ },
+ "PGSUS": {
+  "y": [
+   "2024",
+   "2025"
+  ],
+  "rev": [
+   111.8,
+   154.1
+  ],
+  "ni": [
+   13.3,
+   13.8
+  ],
+  "op": 37.1,
+  "opL": "ebitda",
+  "ocf": null,
+  "fcf": null,
+  "s": {
+   "tr": [
+    "Hasılat %38 artarak 154,1 milyar TL’ye çıktı; net kâr %3 artışla 13,8 milyar TL oldu.",
+    "Esas faaliyet kârı %44 daraldı ve FAVÖK marjı yaklaşık 4 puan düştü; filo yatırımları nedeniyle net borç artıyor."
+   ],
+   "en": [
+    "Revenue rose 38% to TRY 154.1bn; net income edged up 3% to TRY 13.8bn.",
+    "Operating profit fell 44% and EBITDA margin dropped about 4 points; net debt is rising with fleet investment."
+   ]
+  },
+  "w": {
+   "tr": [
+    "Maliyet baskısı",
+    "Borç seviyesi",
+    "Yakıt fiyatları"
+   ],
+   "en": [
+    "Cost pressure",
+    "Debt level",
+    "Fuel prices"
+   ]
+  },
+  "sy": "2025"
+ },
+ "EREGL": {
+  "y": [
+   "2024",
+   "2025"
+  ],
+  "rev": [
+   204.1,
+   208.9
+  ],
+  "ni": [
+   13.5,
+   0.5
+  ],
+  "op": 20.5,
+  "opL": "ebitda",
+  "ocf": null,
+  "fcf": null,
+  "s": {
+   "tr": [
+    "Hasılat %2 artışla 208,9 milyar TL’de yatay kalırken net kâr %96 düşüşle yaklaşık 0,5 milyar TL’ye indi.",
+    "Son çeyrekte net zarar oluştu; ihracat pazarlarındaki koruma önlemleri rekabeti artırıyor."
+   ],
+   "en": [
+    "Revenue was flat at TRY 208.9bn (+2%), while net income fell 96% to about TRY 0.5bn.",
+    "Q4 was loss-making; protective measures in export markets are increasing competition."
+   ]
+  },
+  "w": {
+   "tr": [
+    "Çelik fiyatları",
+    "Avrupa’nın karbon düzenlemesi (SKDM)",
+    "Maliyetler ve net borç"
+   ],
+   "en": [
+    "Steel prices",
+    "EU carbon border rules (CBAM)",
+    "Costs and net debt"
+   ]
+  },
+  "sy": "2025"
+ }
+}
